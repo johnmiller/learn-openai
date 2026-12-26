@@ -7,7 +7,7 @@ Morgan wants a recommendation by noon. Engineering needs a reproducible demonstr
 1. Freeze a candidate revision. Record the SDK, restore steps and exact test commands. Demonstrate lookup, review, repeated requests and concurrent requests. Start two independent stores with the same seed and send one review to each. Record both outcomes and explain the boundary of the fix.
 2. Attach the architecture decision, compatibility review, release manifest, validation transcript and rollback sequence. Propose a durable way to enforce the transition across replicas. Specify a test that would disprove the proposed guarantee.
 3. Recompute the pilot gate from the CSV. Create a table with one row per gate, source, result, uncertainty, owner and retest condition. Include missing evidence explicitly.
-4. Attach the reusable review instructions and held-out evaluation. Show one assistant error, how you detected it and what changed. Write a one-page personal guide for choosing ChatGPT, Codex, a script or manual review.
+4. Include portfolio/spec.md and trace one rule from its source through the review prompt and executable check to the verdict before and after the surprise. Attach the reusable review instructions and held-out evaluation. Show one assistant error, how you detected it and what changed. Write a one-page personal guide for choosing ChatGPT, Codex, a script or manual review.
 5. Write a 150-word maximum decision memo for Morgan. Give engineers a ten-minute walkthrough with a live negative test. Include a short index so another developer can reproduce the packet without chat history.
 
 ## Open after the first verdict

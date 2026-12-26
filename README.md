@@ -26,7 +26,13 @@ A 12-week practicum for experienced ASP.NET developers. Your final task is to de
 
 ## How to use the books
 
-Richard Davies and Rafael Fischer's *Prompt Engineering in Practice* (Manning) is the practical reference. Weekly topics are search cues, not exact section titles. Chip Huyen's *AI Engineering* (O'Reilly) supplies evaluation and system design concepts. Read the selected sections, then translate one idea into a measurable check. Repeated chapters serve different experiments. Full books may require subscription access.
+Within each week's reading hour, spend about 25 minutes on Manning, 20 on the selected O'Reilly sections and 15 on OpenAI training. Use the weekly reading question to guide your skim.
+
+- **Weeks 1-4 and 11.** Richard Davies and Rafael Fischer, [Prompt Engineering in Practice](https://livebook.manning.com/book/prompt-engineering-in-practice). Test how prompt design affects factual accuracy, repeatability and handling of untrusted text.
+- **Weeks 5-10 and 12.** Hari Krishnan, [Spec-Driven Development](https://livebook.manning.com/book/spec-driven-development). Apply chapters 1-6 to Northwind. Keep one evolving portfolio/spec.md with rule IDs, sources, approval status and evidence links. If the MEAP numbering changes, follow the weekly topic.
+- **Throughout.** Chip Huyen, [AI Engineering](https://www.oreilly.com/library/view/ai-engineering/9781098166298/). Use the selected sections to design independent checks and interpret results.
+
+For the capstone, keep the original Week 1 prompt unchanged for comparison. Use your revised prompts and specification separately to explain what improved.
 
 ## Review milestones
 
