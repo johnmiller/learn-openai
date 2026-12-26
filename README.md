@@ -5,7 +5,7 @@ A 12-week practicum for experienced ASP.NET developers. Your final task is to de
 ## Start here
 
 1. Read the [fictional case](CASE.md). Keep the answer key closed until week 4. Skim the [capstone](CAPSTONE.md) so you know what evidence to retain.
-2. Set aside about five hours per week. Spend 60 minutes on selected reading and OpenAI training, 30 on a prediction and plan, 150 on the lab and 60 on review. Reserve eight hours for week 12.
+2. Use five hours as the base schedule, plus the additional reading time below. Spend 60 minutes on selected reading and OpenAI training, 30 on a prediction and plan, 150 on the lab and 60 on review. Reserve eight hours for week 12.
 3. Use ChatGPT, Codex, Git, PowerShell and a supported .NET SDK with ASP.NET Core. No paid API calls are required. Use pasted text or manual source checks if a tool is unavailable. Record substitutions.
 4. Save sanitized work in portfolio/NN/ using the [scorecard](ASSESSMENT.md). Keep code in lab/. Start each experiment from a recorded revision. Never include client data, credentials or real deployment targets.
 
@@ -26,10 +26,25 @@ A 12-week practicum for experienced ASP.NET developers. Your final task is to de
 
 ## How to use the books
 
-Within each week's reading hour, spend about 25 minutes on Manning, 20 on the selected O'Reilly sections and 15 on OpenAI training. Use the weekly reading question to guide your skim.
+Plan about five hours for Weeks 1-4 and 11. Reserve an extra 30-60 minutes in Weeks 5-10 for the second Manning book, depending on reading pace. Week 12 remains an eight-hour capstone. Keep the O'Reilly selections and OpenAI practice focused on the weekly lab.
 
-- **Weeks 1-4 and 11.** Richard Davies and Rafael Fischer, [Prompt Engineering in Practice](https://livebook.manning.com/book/prompt-engineering-in-practice). Test how prompt design affects factual accuracy, repeatability and handling of untrusted text.
-- **Weeks 5-10 and 12.** Hari Krishnan, [Spec-Driven Development](https://livebook.manning.com/book/spec-driven-development). Apply chapters 1-6 to Northwind. Keep one evolving portfolio/spec.md with rule IDs, sources, approval status and evidence links. If the MEAP numbering changes, follow the weekly topic.
+- **Weeks 1-11.** Read one complete chapter per week of Richard Davies and Rafael Fischer's [Prompt Engineering in Practice](https://livebook.manning.com/book/prompt-engineering-in-practice). Chapter numbers match week numbers. The section references in each lesson identify passages to revisit during the lab. Use the PDF if a liveBook link requires sign-in.
+
+| Week | Chapter focus | Evidence to save |
+|---|---|---|
+| 1 | The blueprint | Fixed acceptance check |
+| 2 | Structural elements | Annotated prompt |
+| 3 | Linguistic elements | Before and after research questions |
+| 4 | Patterns | Verified correction or confirmed claim |
+| 5 | Templates | Route template |
+| 6 | Prompt types | Instruction split |
+| 7 | Contextual prompting | Comparison of predictions |
+| 8 | Prompt sampling | Finding counts and test results |
+| 9 | Advanced prompt patterns | Validator observations |
+| 10 | Security | Untrusted input test |
+| 11 | Managing prompts in production | Workflow version decision |
+
+- **Weeks 5-10 and 12.** Hari Krishnan, [Spec-Driven Development](https://livebook.manning.com/book/spec-driven-development). Read only the assigned sections of MEAP v3 in Weeks 5-10. Apply them to Northwind in place of the book's URL shortener exercises. Framework setup and extra repositories are optional. Review your notes in Week 12. Keep one evolving portfolio/spec.md with rule IDs, sources, approval status and evidence links. If the MEAP numbering changes, follow the weekly topic.
 - **Throughout.** Chip Huyen, [AI Engineering](https://www.oreilly.com/library/view/ai-engineering/9781098166298/). Use the selected sections to design independent checks and interpret results.
 
 For the capstone, keep the original Week 1 prompt unchanged for comparison. Use your revised prompts and specification separately to explain what improved.
